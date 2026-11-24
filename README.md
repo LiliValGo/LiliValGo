@@ -27,6 +27,7 @@ decision-ready datasets.
 ![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white)
 ![Spark](https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-0175E2?logo=databricks&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
@@ -38,7 +39,7 @@ decision-ready datasets.
 | Project | What it does | Stack |
 |---|---|---|
 | [gcp-data-engineer-demand-pipeline](https://github.com/LiliValGo/gcp-data-engineer-demand-pipeline) | Batch pipeline that tracks data-engineering job demand in LATAM. Medallion architecture, dbt models, DuckDB locally and BigQuery + Cloud Run on GCP, plus an MCP server for LLM querying. | Python · dbt · DuckDB · BigQuery · Cloud Run · Terraform |
-| [SmartCity](https://github.com/LiliValGo/SmartCity) | Real-time smart-city streaming pipeline for vehicle, GPS, weather and traffic data, stored as Parquet. | Kafka · Spark · S3 · Docker |
+| [eurobank-lakehouse](https://github.com/LiliValGo/eurobank-lakehouse) | Multicloud lakehouse on Databricks: S3 · ADLS · GCS unified with Unity Catalog — sub-15-min ingestion with Auto Loader file events, auditable GDPR right-to-be-forgotten, and FinOps with system tables. | Databricks · Unity Catalog · Delta Lake · Auto Loader · Terraform |
 | [ETL-Pipeline-Environmental-Crimes](https://github.com/LiliValGo/ETL-Pipeline-Environmental-Crimes) | ETL from a public API to PostgreSQL and S3, with structured logging, unit tests and serverless ingestion. | Python · pandas · AWS Lambda · S3 · PostgreSQL |
 | [NLP-for-IPCC-Climate-Reports](https://github.com/LiliValGo/NLP-for-IPCC-Climate-Reports) | Web scraping, PDF processing and NLP to extract and analyze IPCC climate reports. | Python · spaCy · pandas |
 | [AuriData](https://github.com/LiliValGo/AuriData) | Compact, containerized ETL system for historical loads with strict validation. | Python · Docker |
