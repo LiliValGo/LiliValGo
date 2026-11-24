@@ -1,6 +1,6 @@
 # Hi, I'm Lili Valencia Gonzalez
 
-**Data Engineer** building batch and streaming pipelines on GCP and AWS, with a focus on
+**Data Engineer** building batch and streaming lakehouse pipelines across GCP, AWS and Azure, with a focus on
 data quality, reproducible infrastructure, and turning messy real-world data into
 decision-ready datasets.
 
@@ -9,10 +9,11 @@ decision-ready datasets.
 
 ## What I work on
 
-- **Pipelines & architecture** — medallion / lakehouse patterns (Bronze → Silver → Gold), batch and streaming
+- **Pipelines & architecture** — medallion / lakehouse patterns (Bronze → Silver → Gold), from sub-15-min streaming ingestion to batch ELT
 - **Transformations** — SQL and dbt models that run the same locally (DuckDB) and in the cloud (BigQuery)
-- **Data quality** — validation rules, confidence scoring, and tests that run in CI
+- **Data quality** — validation rules, expectations-as-code, and tests that run in CI
 - **Infrastructure as code** — Terraform, containers, and serverless (Cloud Run, AWS Lambda)
+- **Governance & compliance** — Unity Catalog access control, pseudonymization, and GDPR right-to-be-forgotten done auditably
 
 ---
 
