@@ -1,19 +1,29 @@
-# Hi, I'm Lilia Valencia Gonzalez
+# Hi, I'm Lilia Valencia Gonzalez 👋
 
-**Data Engineer** building batch and streaming lakehouse pipelines across GCP, AWS and Azure, with a focus on
-data quality, reproducible infrastructure, and turning messy real-world data into
-decision-ready datasets.
+**Data Engineer** by day, **Environmental Engineer** at heart. 
 
+I used to study how to clean up messy ecosystems; now I clean up messy data pipelines. Same problem-solving mindset, slightly fewer muddy boots.
+
+Currently, I build batch and streaming lakehouse pipelines across **GCP, AWS, and Azure**, focusing on data quality, reproducible infrastructure, and turning chaotic real-world data into decision-ready datasets. Beyond moving data from point A to point B, I love applying my environmental engineering background to extract meaningful insights from environmental and climate data—because knowing *how* to build the pipeline is great, but understanding the physical reality behind the numbers is where the real value lives.
 
 ---
 
-## What I work on
+### What I actually work on
 
-- **Pipelines & architecture** — medallion / lakehouse patterns (Bronze → Silver → Gold), from sub-15-min streaming ingestion to batch ELT
-- **Transformations** — SQL and dbt models that run the same locally (DuckDB) and in the cloud (BigQuery)
-- **Data quality** — validation rules, expectations-as-code, and tests that run in CI
-- **Infrastructure as code** — Terraform, containers, and serverless (Cloud Run, AWS Lambda)
-- **Governance & compliance** — Unity Catalog access control, pseudonymization, and GDPR right-to-be-forgotten done auditably
+* **Pipelines & architecture** — Medallion / lakehouse patterns (`Bronze → Silver → Gold`), from sub-15-min streaming ingestion to batch ELT (and yes, making sure they don't wake anyone up at 3 AM).
+* **Transformations** — SQL and dbt models that run the exact same way locally (**DuckDB**) and in the cloud (**BigQuery**), because "it works on my machine" isn't a deployment strategy.
+* **Data quality** — Validation rules, expectations-as-code, and automated tests in CI so bad data gets caught before it hits a dashboard.
+* **Infrastructure as code** — Terraform, containers, and serverless (**Cloud Run, AWS Lambda**) for setups that can be rebuilt without panic.
+* **Governance & compliance** — **Unity Catalog** access control, pseudonymization, and auditable GDPR right-to-be-forgotten workflows.
+* **Environmental & climate data** — Bridging domain knowledge with modern data stacks to analyze climate patterns, environmental metrics, and sustainability datasets with rigor.
+
+---
+
+### My data philosophy (the realistic version)
+* Clean data is a myth, so I design for resilience and observability instead.
+* Good documentation is a love letter to your future self.
+* Domain context matters—especially when the data represents the real world and our climate.
+
 
 ---
 
