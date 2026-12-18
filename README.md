@@ -1,4 +1,4 @@
-# Hi, I'm Lili Valencia Gonzalez
+# Hi, I'm Lilia Valencia Gonzalez
 
 **Data Engineer** building batch and streaming lakehouse pipelines across GCP, AWS and Azure, with a focus on
 data quality, reproducible infrastructure, and turning messy real-world data into
